@@ -67,6 +67,14 @@
     },
     "sockjs@0.3.24": {
       "uuid": "$uuid"
+    },
+    "cross-spawn@6": "6.0.7",
+    "cross-spawn@7": "7.1.2",
+    "websocket-driver": "0.8.3",
+    "yorkie": {
+      "execa": {
+        "cross-spawn": "6.0.7"
+      }
     }
   },
   "engines": {
